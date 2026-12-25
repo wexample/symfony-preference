@@ -1,6 +1,6 @@
 # symfony-preference
 
-Version: 3.0.2
+Version: 3.0.3
 
 Preferences kept per owner — a user, or everybody — in a cookie, the session or the database
 
